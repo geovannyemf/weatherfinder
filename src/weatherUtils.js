@@ -1,18 +1,27 @@
 // Sistema de clasificación de clima Pokémon GO
 // Basado en los 7 climas oficiales del juego
 
-// Iconos oficiales de Pokémon GO (Bulbapedia)
-const BULBA_BASE = 'https://bulbapedia.bulbagarden.net/wiki/Special:FilePath/';
+// Iconos oficiales de Pokémon GO (almacenados localmente)
+import sunnyIcon from './assets/icons/weather/Sunny_icon_GO.png';
+import clearIcon from './assets/icons/weather/Clear_icon_GO.png';
+import partlyCloudyDayIcon from './assets/icons/weather/Partly_cloudy_day_icon_GO.png';
+import partlyCloudyNightIcon from './assets/icons/weather/Partly_cloudy_night_icon_GO.png';
+import rainIcon from './assets/icons/weather/Rain_icon_GO.png';
+import cloudyIcon from './assets/icons/weather/Cloudy_icon_GO.png';
+import windyIcon from './assets/icons/weather/Windy_icon_GO.png';
+import snowIcon from './assets/icons/weather/Snow_icon_GO.png';
+import fogIcon from './assets/icons/weather/Fog_icon_GO.png';
+
 export const PGO_ICON_URLS = {
-  SUNNY_DAY:           `${BULBA_BASE}Sunny_icon_GO.png`,
-  SUNNY_NIGHT:         `${BULBA_BASE}Clear_icon_GO.png`,
-  PARTLY_CLOUDY_DAY:   `${BULBA_BASE}Partly_cloudy_day_icon_GO.png`,
-  PARTLY_CLOUDY_NIGHT: `${BULBA_BASE}Partly_cloudy_night_icon_GO.png`,
-  RAIN:                `${BULBA_BASE}Rain_icon_GO.png`,
-  CLOUDY:              `${BULBA_BASE}Cloudy_icon_GO.png`,
-  WINDY:               `${BULBA_BASE}Windy_icon_GO.png`,
-  SNOW:                `${BULBA_BASE}Snow_icon_GO.png`,
-  FOG:                 `${BULBA_BASE}Fog_icon_GO.png`,
+  SUNNY_DAY:           sunnyIcon,
+  SUNNY_NIGHT:         clearIcon,
+  PARTLY_CLOUDY_DAY:   partlyCloudyDayIcon,
+  PARTLY_CLOUDY_NIGHT: partlyCloudyNightIcon,
+  RAIN:                rainIcon,
+  CLOUDY:              cloudyIcon,
+  WINDY:               windyIcon,
+  SNOW:                snowIcon,
+  FOG:                 fogIcon,
 };
 
 /**
